@@ -1,68 +1,30 @@
-# Hi, I'm Tanishq 👋
+# Hi, I'm Tanishq
 
-**Azure DevOps & Cloud Engineer · Automation · Azure AI**
+**Azure Team Lead - cloud infrastructure, migrations and Azure AI**
 
-I work with enterprise Azure environments — building CI/CD pipelines, automating infrastructure with Terraform & Bicep, leading cloud migrations, and now exploring Azure AI to bring intelligence into DevOps workflows.
+Jaipur, India
 
-> 200+ Azure migrations delivered · Multi-region enterprise clients · Currently: Azure AI & MLOps
+I design, build and migrate Microsoft cloud environments for US managed service providers, and I lead a small Azure delivery team. Most of my days go to landing zones, Azure Virtual Desktop, Entra ID security, backup and disaster recovery, and moving workloads between subscriptions and tenants without breaking them.
 
----
+## What I work on
 
-## 🛠 What I Work With
+- **Migrations:** cross-subscription, cross-tenant and on-prem to Azure, usually in weekend cutover windows.
+- **Landing zones:** networking, identity, governance and security baselines in Bicep and Terraform.
+- **Azure Virtual Desktop:** golden images, FSLogix profiles, scaling plans and the troubleshooting that follows.
+- **Azure AI:** Microsoft Foundry and Document Intelligence wired into client workloads.
+- **Cost:** finding what a tenant pays for and does not use.
 
-**Cloud & Infra**
-`Microsoft Azure` `AKS` `Azure Functions` `App Service` `Container Apps` `Azure SQL` `Cosmos DB` `AVD`
+## On this GitHub
 
-**DevOps & IaC**
-`Azure DevOps` `Terraform` `Bicep` `Docker` `Kubernetes` `GitHub Actions` `Jenkins`
+| Project | What it is |
+| --- | --- |
+| [azure-savings-scan](https://github.com/TanishqBansal2645/azure-savings-scan) | A free, read-only PowerShell scan that finds Azure resources that cost money and do no work, and estimates the waste per month from Azure list prices. Site: [azureoptimize.pro](https://azureoptimize.pro) |
 
-**Identity & Security**
-`Entra ID` `RBAC` `Managed Identities` `Key Vault` `Azure Policy` `Private Endpoints`
+## Tools I reach for
 
-**Automation & Scripting**
-`Python` `PowerShell` `Shell` `Logic Apps` `Power Automate`
+`Azure` `Entra ID` `Azure Virtual Desktop` `Bicep` `Terraform` `PowerShell` `Python` `KQL` `Azure DevOps` `GitHub Actions` `AKS` `Azure Backup` `Site Recovery` `Microsoft Foundry`
 
-**Monitoring & BI**
-`Azure Monitor` `Log Analytics` `Application Insights` `Power BI`
-
-**AI (current focus)**
-`Azure OpenAI` `Azure AI Studio` `Cognitive Services`
-
----
-
-## 📁 What's in This GitHub
-
-Here's what I'm building and sharing here:
-
-| Repo | What it is |
-|------|------------|
-| [`azure-landing-zone`](https://github.com/TanishqBansal2645) | Reusable Terraform & Bicep templates for standardised Azure Landing Zone deployments |
-| [`azure-migration-toolkit`](https://github.com/TanishqBansal2645) | Pre-migration assessment scripts — readiness checks, dependency mapping, quota validation |
-| [`azure-devops-pipelines`](https://github.com/TanishqBansal2645) | Production-ready CI/CD pipeline templates for Azure DevOps (app + infra) |
-| [`entra-id-automation`](https://github.com/TanishqBansal2645) | PowerShell scripts for Entra ID governance — user lifecycle, RBAC, conditional access |
-| [`azure-ops-scripts`](https://github.com/TanishqBansal2645) | Day-to-day Azure operational automation: VM management, cost reports, backup scripts |
-| [`azure-ai-experiments`](https://github.com/TanishqBansal2645) | Exploring Azure OpenAI & AI Studio — automating cloud ops with LLMs |
-
-> ⚠️ Repos being populated — work in progress. Check back regularly.
-
----
-
-## 📊 GitHub Stats
-
-![Tanishq's GitHub Stats](https://github-readme-stats.vercel.app/api?username=TanishqBansal2645&show_icons=true&theme=github_dark&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TanishqBansal2645&layout=compact&theme=github_dark&hide_border=true)
-
----
-
-## 📜 Certifications
-
-- ✅ **AZ-900** — Azure Fundamentals
-- ⏳ **AI-900** — Azure AI Fundamentals *(in progress)*
-- 🔜 AZ-104 · AZ-305 *(planned)*
-
----
-
-## 📬 Let's Connect
+## Say hello
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Tanishq%20Bansal-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/tanishq-bansal-7563b0132/)
 [![Email](https://img.shields.io/badge/Email-tanishqbansal2645%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:tanishqbansal2645@gmail.com)
